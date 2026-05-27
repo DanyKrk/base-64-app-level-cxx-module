@@ -1,3 +1,6 @@
+THIS IS A TUTORIAL PROJECT: https://reactnative.dev/docs/next/the-new-architecture/pure-cxx-modules
+
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
